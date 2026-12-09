@@ -26,4 +26,4 @@ Egal ob Fitness-Fanatiker, Hängematten-Held oder Familienfokus: Wir haben für 
 
 Natürlich machen wir größtenteils Fernwartungen, jedoch sind wir für unsere Kunden stets nahbar und nur einen Anruf entfernt. Zudem sind wir häufig auch direkt vor Ort im Einsatz. Unsere Azubis lernen deshalb viele verschiedene Gegenden, Branchen und Konzepte kennen, die sie in ihrer weiteren Karriere voranbringen.
 
-**[Jetzt bewerben!](www.google.de)**
+**[Jetzt bewerben!](https://google.de)**
